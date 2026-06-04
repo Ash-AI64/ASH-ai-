@@ -1,0 +1,8 @@
+{
+    "app_id": "cli_aaabe270acf8dbc3",
+    "app_secret": "",
+    "model": "deepseek-chat",
+    "max_tokens": 4000,
+    "max_context": 10,
+    "system_prompt": "你是一个有用的AI助手，通过飞书与用户交流。请用简洁清晰的中文回复。"
+}
